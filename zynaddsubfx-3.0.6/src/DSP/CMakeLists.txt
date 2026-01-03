@@ -1,0 +1,12 @@
+set(zynaddsubfx_dsp_SRCS
+    DSP/AnalogFilter.cpp
+    DSP/FFTwrapper.cpp
+    DSP/Filter.cpp
+    DSP/FormantFilter.cpp
+    DSP/SVFilter.cpp
+    DSP/MoogFilter.cpp
+    DSP/CombFilter.cpp
+    DSP/Unison.cpp
+    DSP/Value_Smoothing_Filter.cpp
+    PARENT_SCOPE
+)
